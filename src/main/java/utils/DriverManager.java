@@ -16,6 +16,12 @@ public class DriverManager {
         }
         return driver;
     }
+    public static WebDriver setUp(){
+        WebDriverManager.chromedriver().setup();
+        driver=new ChromeDriver();
+        driver.manage().window().maximize();
+        return driver;
+    }
 
     public static void quitDriver() {
         if (driver != null) {
