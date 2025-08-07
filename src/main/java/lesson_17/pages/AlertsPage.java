@@ -51,7 +51,7 @@ public class AlertsPage {
         System.out.println("First alert text: " + alert1.getText());
         alert1.accept();
 
-        // Wait for the success message outside the alert
+
         waitForResultMessage(resultAlert1);
     }
 

@@ -1,4 +1,4 @@
-package lesson_17.tests;
+package lesson_17;
 
 import lesson_17.pages.AlertsPage;
 import lesson_17.pages.DragDropPage;
