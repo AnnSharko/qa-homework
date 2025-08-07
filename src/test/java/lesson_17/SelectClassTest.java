@@ -14,8 +14,6 @@ import utils.DriverManager;
 
 import java.time.Duration;
 
-import static utils.DriverManager.driver;
-
 public class SelectClassTest {
 
     private WebDriver driver;
